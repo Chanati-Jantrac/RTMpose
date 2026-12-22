@@ -1,0 +1,147 @@
+{
+ "bbox_padding": 1.25,
+ "bgr_to_rgb": true,
+ "flip_indices": [
+  0,
+  2,
+  1,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  12,
+  11,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19
+ ],
+ "flip_test": true,
+ "input_kind": "real crops from the validation set",
+ "input_size": [
+  192,
+  256
+ ],
+ "keypoints": [
+  "rostrum",
+  "eye_L",
+  "eye_R",
+  "carapace_end",
+  "a1_end",
+  "a2_end",
+  "a3_end",
+  "a4_end",
+  "a5_end",
+  "a6_end",
+  "telson_end",
+  "uropod_L",
+  "uropod_R",
+  "vent_c_a1",
+  "vent_a1_a2",
+  "vent_a2_a3",
+  "vent_a3_a4",
+  "vent_a4_a5",
+  "vent_a5_a6",
+  "vent_a6_tel"
+ ],
+ "mean": [
+  123.675,
+  116.28,
+  103.53
+ ],
+ "note": "images_u8 = crop warped to 192x256 RGB; model input = (images_u8 - mean) / std, channels first",
+ "parity": {
+  "labels_note": "NME of the decoded keypoints against the labels of the stored crops (real crops from the validation set); a check that the model and the warp are not both wrong, not a validation score",
+  "pytorch_fp32_nme_vs_labels": {
+   "n_images": 3,
+   "nme_mean": 0.9703069471726953,
+   "pck10_mean": 0.016666666666666666,
+   "per_image_nme": [
+    0.9876529005397877,
+    1.0737669666071523,
+    0.849500974371146
+   ]
+  },
+  "reference": "PyTorch fp32 model on the same stored inputs (plain + horizontally flipped pass, flip-test decode)",
+  "variants": {
+   "onnx_fp32": {
+    "file": "rtmpose_t_smoke.onnx",
+    "max_abs_logit_diff": 5e-06,
+    "max_kp_diff_crop_px": 0.0,
+    "max_kp_diff_input_px": 0.0,
+    "mean_kp_diff_input_px": 0.0,
+    "n_images": 3,
+    "n_points": 60,
+    "nme_vs_labels": {
+     "n_images": 3,
+     "nme_mean": 0.9703069471726953,
+     "pck10_mean": 0.016666666666666666,
+     "per_image_nme": [
+      0.9876529005397877,
+      1.0737669666071523,
+      0.849500974371146
+     ]
+    }
+   },
+   "onnx_int8": {
+    "file": "rtmpose_t_smoke_int8.onnx",
+    "max_abs_logit_diff": 0.154931,
+    "max_kp_diff_crop_px": 213.1941,
+    "max_kp_diff_input_px": 191.5235,
+    "mean_kp_diff_input_px": 72.05155,
+    "n_images": 3,
+    "n_points": 60,
+    "nme_vs_labels": {
+     "n_images": 3,
+     "nme_mean": 0.927442447206988,
+     "pck10_mean": 0.03333333333333333,
+     "per_image_nme": [
+      0.9937611114564024,
+      1.0205558831402413,
+      0.7680103470243205
+     ]
+    },
+    "note": "numbers only; no acceptance claim; dynamic quantisation of a conv net may not be faster on every CPU",
+    "weight_type": "QUInt8"
+   },
+   "pth_fp16": {
+    "file": "rtmpose_t_smoke_fp16.pth",
+    "max_abs_logit_diff": 0.023664,
+    "max_kp_diff_crop_px": 213.1934,
+    "max_kp_diff_input_px": 191.5,
+    "mean_kp_diff_input_px": 8.67618,
+    "n_images": 3,
+    "n_points": 60,
+    "nme_vs_labels": {
+     "n_images": 3,
+     "nme_mean": 0.9718219131751128,
+     "pck10_mean": 0.016666666666666666,
+     "per_image_nme": [
+      1.0035216926426993,
+      1.0738219675940575,
+      0.8381220792885818
+     ]
+    },
+    "note": "fp16-rounded weights run in fp32 on CPU"
+   }
+  }
+ },
+ "simcc_split_ratio": 2.0,
+ "source_images": [
+  "srivichai_001.jpg",
+  "srivichai_006.jpg",
+  "srivichai_015.jpg"
+ ],
+ "std": [
+  58.395,
+  57.12,
+  57.375
+ ]
+}

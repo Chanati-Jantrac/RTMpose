@@ -1,0 +1,42 @@
+{
+ "checkpoint": "rtmpose-m_simcc-aic-coco_pt-aic-coco_420e-256x192-63eb25f7_20230126.pth",
+ "input_size_hw": [
+  256,
+  192
+ ],
+ "missing_in_checkpoint": [],
+ "non_head_not_loaded": [],
+ "num_keypoints": 20,
+ "params_in_model": 13723799,
+ "params_not_loaded": 752660,
+ "reinitialised": [
+  {
+   "checkpoint_shape": [
+    17
+   ],
+   "model_shape": [
+    20
+   ],
+   "name": "head.final_layer.bias"
+  },
+  {
+   "checkpoint_shape": [
+    17,
+    768,
+    7,
+    7
+   ],
+   "model_shape": [
+    20,
+    768,
+    7,
+    7
+   ],
+   "name": "head.final_layer.weight"
+  }
+ ],
+ "requested_reinit": [],
+ "tensors_in_model": 362,
+ "tensors_loaded": 360,
+ "unexpected_in_checkpoint": []
+}

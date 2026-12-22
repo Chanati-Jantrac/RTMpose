@@ -1,0 +1,162 @@
+{
+ "bbox_padding": 1.25,
+ "bgr_to_rgb": true,
+ "flip_indices": [
+  0,
+  2,
+  1,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  12,
+  11,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19
+ ],
+ "flip_test": true,
+ "input_kind": "real crops from the validation set",
+ "input_size": [
+  160,
+  224
+ ],
+ "keypoints": [
+  "rostrum",
+  "eye_L",
+  "eye_R",
+  "carapace_end",
+  "a1_end",
+  "a2_end",
+  "a3_end",
+  "a4_end",
+  "a5_end",
+  "a6_end",
+  "telson_end",
+  "uropod_L",
+  "uropod_R",
+  "vent_c_a1",
+  "vent_a1_a2",
+  "vent_a2_a3",
+  "vent_a3_a4",
+  "vent_a4_a5",
+  "vent_a5_a6",
+  "vent_a6_tel"
+ ],
+ "mean": [
+  123.675,
+  116.28,
+  103.53
+ ],
+ "note": "images_u8 = crop warped to 160x224 RGB; model input = (images_u8 - mean) / std, channels first",
+ "parity": {
+  "labels_note": "NME of the decoded keypoints against the labels of the stored crops (real crops from the validation set); a check that the model and the warp are not both wrong, not a validation score",
+  "pytorch_fp32_nme_vs_labels": {
+   "n_images": 6,
+   "nme_mean": 0.03402497540142695,
+   "pck10_mean": 0.9662280701754385,
+   "per_image_nme": [
+    0.024736944453694433,
+    0.048839741846073495,
+    0.021173658272399726,
+    0.052440092580370336,
+    0.024493039651846,
+    0.03246637560417774
+   ]
+  },
+  "reference": "PyTorch fp32 model on the same stored inputs (plain + horizontally flipped pass, flip-test decode)",
+  "variants": {
+   "onnx_fp32": {
+    "file": "rtmpose_m_a2.onnx",
+    "max_abs_logit_diff": 5e-06,
+    "max_kp_diff_crop_px": 0.0,
+    "max_kp_diff_input_px": 0.0,
+    "mean_kp_diff_input_px": 0.0,
+    "n_images": 6,
+    "n_points": 120,
+    "nme_vs_labels": {
+     "n_images": 6,
+     "nme_mean": 0.03402497540142695,
+     "pck10_mean": 0.9662280701754385,
+     "per_image_nme": [
+      0.024736944453694433,
+      0.048839741846073495,
+      0.021173658272399726,
+      0.052440092580370336,
+      0.024493039651846,
+      0.03246637560417774
+     ]
+    }
+   },
+   "onnx_int8": {
+    "file": "rtmpose_m_a2_int8.onnx",
+    "max_abs_logit_diff": 2.439528,
+    "max_kp_diff_crop_px": 13.9947,
+    "max_kp_diff_input_px": 18.1728,
+    "mean_kp_diff_input_px": 2.23776,
+    "n_images": 6,
+    "n_points": 120,
+    "nme_vs_labels": {
+     "n_images": 6,
+     "nme_mean": 0.03853233257121544,
+     "pck10_mean": 0.9495614035087719,
+     "per_image_nme": [
+      0.029003341714063234,
+      0.0528248430841785,
+      0.021412853206361302,
+      0.06416929289194678,
+      0.030097311477690708,
+      0.03368635305305208
+     ]
+    },
+    "note": "numbers only; no acceptance claim; dynamic quantisation of a conv net may not be faster on every CPU",
+    "weight_type": "QUInt8"
+   },
+   "pth_fp16": {
+    "file": "rtmpose_m_a2_fp16.pth",
+    "max_abs_logit_diff": 0.003598,
+    "max_kp_diff_crop_px": 1.0078,
+    "max_kp_diff_input_px": 0.5,
+    "mean_kp_diff_input_px": 0.00417,
+    "n_images": 6,
+    "n_points": 120,
+    "nme_vs_labels": {
+     "n_images": 6,
+     "nme_mean": 0.03399784119559273,
+     "pck10_mean": 0.9662280701754385,
+     "per_image_nme": [
+      0.024736944453694433,
+      0.048839741846073495,
+      0.021173658272399726,
+      0.052440092580370336,
+      0.024493039651846,
+      0.03230357036917242
+     ]
+    },
+    "note": "fp16-rounded weights run in fp32 on CPU"
+   }
+  }
+ },
+ "simcc_split_ratio": 2.0,
+ "source_images": [
+  "srisuban_001.jpg",
+  "srisuban_006.jpg",
+  "srisuban_009.jpg",
+  "srisuban_015.jpg",
+  "srisuban_023.jpg",
+  "manual_m20_A_Wt.jpg"
+ ],
+ "std": [
+  58.395,
+  57.12,
+  57.375
+ ]
+}

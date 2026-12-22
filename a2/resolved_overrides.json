@@ -1,0 +1,724 @@
+{
+ "backbone_init_cfg_none": true,
+ "checkpoint_hook": {
+  "by_epoch": true,
+  "interval": 1,
+  "max_keep_ckpts": 3,
+  "rule": "less",
+  "save_best": "shrimp/NME",
+  "save_last": true,
+  "save_optimizer": true,
+  "save_param_scheduler": true,
+  "type": "CheckpointHook"
+ },
+ "config_file": "/content/mmpose/projects/rtmpose/rtmpose/body_2d_keypoint/rtmpose-m_8xb256-420e_coco-256x192.py",
+ "ema": "auto",
+ "epochs": 300,
+ "flip_indices": [
+  0,
+  2,
+  1,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  12,
+  11,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19
+ ],
+ "flip_pairs": [
+  [
+   1,
+   2
+  ],
+  [
+   11,
+   12
+  ]
+ ],
+ "has_val": true,
+ "in_featuremap_size_wh": [
+  5,
+  7
+ ],
+ "input_size_hw": [
+  224,
+  160
+ ],
+ "input_size_wh": [
+  160,
+  224
+ ],
+ "keypoint_names": [
+  "rostrum",
+  "eye_L",
+  "eye_R",
+  "carapace_end",
+  "a1_end",
+  "a2_end",
+  "a3_end",
+  "a4_end",
+  "a5_end",
+  "a6_end",
+  "telson_end",
+  "uropod_L",
+  "uropod_R",
+  "vent_c_a1",
+  "vent_a1_a2",
+  "vent_a2_a3",
+  "vent_a3_a4",
+  "vent_a4_a5",
+  "vent_a5_a6",
+  "vent_a6_tel"
+ ],
+ "load_from": "/content/rtm/rtmpose-m_simcc-aic-coco_pt-aic-coco_420e-256x192-63eb25f7_20230126.pth",
+ "logger_hook": {
+  "interval": 20,
+  "type": "LoggerHook"
+ },
+ "lr": 0.0005,
+ "no_flip": false,
+ "num_keypoints": 20,
+ "param_scheduler": [
+  {
+   "begin": 0,
+   "by_epoch": false,
+   "end": 40,
+   "start_factor": 1e-05,
+   "type": "LinearLR"
+  },
+  {
+   "T_max": 150,
+   "begin": 150,
+   "by_epoch": true,
+   "convert_to_iter_based": true,
+   "end": 300,
+   "eta_min": 2.5e-05,
+   "type": "CosineAnnealingLR"
+  }
+ ],
+ "pretrained": "zoo",
+ "progress_hook": {
+  "metric_key": "shrimp/NME",
+  "size": "m",
+  "tag": "a2",
+  "total_epochs": 300,
+  "type": "KitProgressHook",
+  "work_dir": "/content/kit_run/work"
+ },
+ "reinit_layers": [],
+ "resume": false,
+ "rotate": 180.0,
+ "scale": [
+  0.5,
+  1.5
+ ],
+ "seed": null,
+ "simcc_bins_wh": [
+  320,
+  448
+ ],
+ "simcc_sigma": [
+  4.083,
+  4.953
+ ],
+ "size": "m",
+ "size_values_written": 17,
+ "train_dataloader": {
+  "batch_size": 16,
+  "dataset": {
+   "ann_file": "/content/kit_run/data/kit_train.json",
+   "data_mode": "topdown",
+   "data_prefix": {
+    "img": "/content/kit_run/data/images"
+   },
+   "data_root": "/content/kit_run/data",
+   "metainfo": {
+    "dataset_name": "shrimp20",
+    "joint_weights": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "keypoint_info": {
+     "0": {
+      "color": [
+       255,
+       128,
+       0
+      ],
+      "id": 0,
+      "name": "rostrum",
+      "swap": "",
+      "type": "upper"
+     },
+     "1": {
+      "color": [
+       255,
+       128,
+       0
+      ],
+      "id": 1,
+      "name": "eye_L",
+      "swap": "eye_R",
+      "type": "upper"
+     },
+     "2": {
+      "color": [
+       255,
+       128,
+       0
+      ],
+      "id": 2,
+      "name": "eye_R",
+      "swap": "eye_L",
+      "type": "upper"
+     },
+     "3": {
+      "color": [
+       255,
+       128,
+       0
+      ],
+      "id": 3,
+      "name": "carapace_end",
+      "swap": "",
+      "type": "upper"
+     },
+     "4": {
+      "color": [
+       255,
+       128,
+       0
+      ],
+      "id": 4,
+      "name": "a1_end",
+      "swap": "",
+      "type": "upper"
+     },
+     "5": {
+      "color": [
+       255,
+       128,
+       0
+      ],
+      "id": 5,
+      "name": "a2_end",
+      "swap": "",
+      "type": "upper"
+     },
+     "6": {
+      "color": [
+       255,
+       128,
+       0
+      ],
+      "id": 6,
+      "name": "a3_end",
+      "swap": "",
+      "type": "upper"
+     },
+     "7": {
+      "color": [
+       255,
+       128,
+       0
+      ],
+      "id": 7,
+      "name": "a4_end",
+      "swap": "",
+      "type": "upper"
+     },
+     "8": {
+      "color": [
+       255,
+       128,
+       0
+      ],
+      "id": 8,
+      "name": "a5_end",
+      "swap": "",
+      "type": "upper"
+     },
+     "9": {
+      "color": [
+       255,
+       128,
+       0
+      ],
+      "id": 9,
+      "name": "a6_end",
+      "swap": "",
+      "type": "upper"
+     },
+     "10": {
+      "color": [
+       255,
+       128,
+       0
+      ],
+      "id": 10,
+      "name": "telson_end",
+      "swap": "",
+      "type": "upper"
+     },
+     "11": {
+      "color": [
+       255,
+       128,
+       0
+      ],
+      "id": 11,
+      "name": "uropod_L",
+      "swap": "uropod_R",
+      "type": "upper"
+     },
+     "12": {
+      "color": [
+       255,
+       128,
+       0
+      ],
+      "id": 12,
+      "name": "uropod_R",
+      "swap": "uropod_L",
+      "type": "upper"
+     },
+     "13": {
+      "color": [
+       255,
+       128,
+       0
+      ],
+      "id": 13,
+      "name": "vent_c_a1",
+      "swap": "",
+      "type": "upper"
+     },
+     "14": {
+      "color": [
+       255,
+       128,
+       0
+      ],
+      "id": 14,
+      "name": "vent_a1_a2",
+      "swap": "",
+      "type": "upper"
+     },
+     "15": {
+      "color": [
+       255,
+       128,
+       0
+      ],
+      "id": 15,
+      "name": "vent_a2_a3",
+      "swap": "",
+      "type": "upper"
+     },
+     "16": {
+      "color": [
+       255,
+       128,
+       0
+      ],
+      "id": 16,
+      "name": "vent_a3_a4",
+      "swap": "",
+      "type": "upper"
+     },
+     "17": {
+      "color": [
+       255,
+       128,
+       0
+      ],
+      "id": 17,
+      "name": "vent_a4_a5",
+      "swap": "",
+      "type": "upper"
+     },
+     "18": {
+      "color": [
+       255,
+       128,
+       0
+      ],
+      "id": 18,
+      "name": "vent_a5_a6",
+      "swap": "",
+      "type": "upper"
+     },
+     "19": {
+      "color": [
+       255,
+       128,
+       0
+      ],
+      "id": 19,
+      "name": "vent_a6_tel",
+      "swap": "",
+      "type": "upper"
+     }
+    },
+    "sigmas": [
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05
+    ],
+    "skeleton_info": {}
+   },
+   "pipeline": null,
+   "type": "CocoDataset"
+  },
+  "num_workers": 2,
+  "persistent_workers": false,
+  "sampler": {
+   "shuffle": true,
+   "type": "DefaultSampler"
+  }
+ },
+ "val_dataloader": {
+  "batch_size": 16,
+  "dataset": {
+   "ann_file": "/content/kit_run/data/kit_val.json",
+   "data_mode": "topdown",
+   "data_prefix": {
+    "img": "/content/kit_run/data/images"
+   },
+   "data_root": "/content/kit_run/data",
+   "metainfo": {
+    "dataset_name": "shrimp20",
+    "joint_weights": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "keypoint_info": {
+     "0": {
+      "color": [
+       255,
+       128,
+       0
+      ],
+      "id": 0,
+      "name": "rostrum",
+      "swap": "",
+      "type": "upper"
+     },
+     "1": {
+      "color": [
+       255,
+       128,
+       0
+      ],
+      "id": 1,
+      "name": "eye_L",
+      "swap": "eye_R",
+      "type": "upper"
+     },
+     "2": {
+      "color": [
+       255,
+       128,
+       0
+      ],
+      "id": 2,
+      "name": "eye_R",
+      "swap": "eye_L",
+      "type": "upper"
+     },
+     "3": {
+      "color": [
+       255,
+       128,
+       0
+      ],
+      "id": 3,
+      "name": "carapace_end",
+      "swap": "",
+      "type": "upper"
+     },
+     "4": {
+      "color": [
+       255,
+       128,
+       0
+      ],
+      "id": 4,
+      "name": "a1_end",
+      "swap": "",
+      "type": "upper"
+     },
+     "5": {
+      "color": [
+       255,
+       128,
+       0
+      ],
+      "id": 5,
+      "name": "a2_end",
+      "swap": "",
+      "type": "upper"
+     },
+     "6": {
+      "color": [
+       255,
+       128,
+       0
+      ],
+      "id": 6,
+      "name": "a3_end",
+      "swap": "",
+      "type": "upper"
+     },
+     "7": {
+      "color": [
+       255,
+       128,
+       0
+      ],
+      "id": 7,
+      "name": "a4_end",
+      "swap": "",
+      "type": "upper"
+     },
+     "8": {
+      "color": [
+       255,
+       128,
+       0
+      ],
+      "id": 8,
+      "name": "a5_end",
+      "swap": "",
+      "type": "upper"
+     },
+     "9": {
+      "color": [
+       255,
+       128,
+       0
+      ],
+      "id": 9,
+      "name": "a6_end",
+      "swap": "",
+      "type": "upper"
+     },
+     "10": {
+      "color": [
+       255,
+       128,
+       0
+      ],
+      "id": 10,
+      "name": "telson_end",
+      "swap": "",
+      "type": "upper"
+     },
+     "11": {
+      "color": [
+       255,
+       128,
+       0
+      ],
+      "id": 11,
+      "name": "uropod_L",
+      "swap": "uropod_R",
+      "type": "upper"
+     },
+     "12": {
+      "color": [
+       255,
+       128,
+       0
+      ],
+      "id": 12,
+      "name": "uropod_R",
+      "swap": "uropod_L",
+      "type": "upper"
+     },
+     "13": {
+      "color": [
+       255,
+       128,
+       0
+      ],
+      "id": 13,
+      "name": "vent_c_a1",
+      "swap": "",
+      "type": "upper"
+     },
+     "14": {
+      "color": [
+       255,
+       128,
+       0
+      ],
+      "id": 14,
+      "name": "vent_a1_a2",
+      "swap": "",
+      "type": "upper"
+     },
+     "15": {
+      "color": [
+       255,
+       128,
+       0
+      ],
+      "id": 15,
+      "name": "vent_a2_a3",
+      "swap": "",
+      "type": "upper"
+     },
+     "16": {
+      "color": [
+       255,
+       128,
+       0
+      ],
+      "id": 16,
+      "name": "vent_a3_a4",
+      "swap": "",
+      "type": "upper"
+     },
+     "17": {
+      "color": [
+       255,
+       128,
+       0
+      ],
+      "id": 17,
+      "name": "vent_a4_a5",
+      "swap": "",
+      "type": "upper"
+     },
+     "18": {
+      "color": [
+       255,
+       128,
+       0
+      ],
+      "id": 18,
+      "name": "vent_a5_a6",
+      "swap": "",
+      "type": "upper"
+     },
+     "19": {
+      "color": [
+       255,
+       128,
+       0
+      ],
+      "id": 19,
+      "name": "vent_a6_tel",
+      "swap": "",
+      "type": "upper"
+     }
+    },
+    "sigmas": [
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05
+    ],
+    "skeleton_info": {}
+   },
+   "pipeline": null,
+   "test_mode": true,
+   "type": "CocoDataset"
+  },
+  "drop_last": false,
+  "num_workers": 2,
+  "persistent_workers": false,
+  "sampler": {
+   "round_up": false,
+   "shuffle": false,
+   "type": "DefaultSampler"
+  }
+ },
+ "val_evaluator": {
+  "ann_file": "/content/kit_run/data/kit_val.json",
+  "type": "ShrimpNME"
+ },
+ "val_interval": 1,
+ "work_dir": "/content/kit_run/work"
+}

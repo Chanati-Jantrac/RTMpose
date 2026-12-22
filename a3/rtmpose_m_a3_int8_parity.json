@@ -1,0 +1,74 @@
+{
+ "bbox_padding": 1.25,
+ "bgr_to_rgb": true,
+ "flip_indices": [
+  0,
+  2,
+  1,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  12,
+  11,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19
+ ],
+ "flip_test": true,
+ "input_kind": "real crops from the validation set",
+ "input_size": [
+  128,
+  192
+ ],
+ "keypoints": [
+  "rostrum",
+  "eye_L",
+  "eye_R",
+  "carapace_end",
+  "a1_end",
+  "a2_end",
+  "a3_end",
+  "a4_end",
+  "a5_end",
+  "a6_end",
+  "telson_end",
+  "uropod_L",
+  "uropod_R",
+  "vent_c_a1",
+  "vent_a1_a2",
+  "vent_a2_a3",
+  "vent_a3_a4",
+  "vent_a4_a5",
+  "vent_a5_a6",
+  "vent_a6_tel"
+ ],
+ "mean": [
+  123.675,
+  116.28,
+  103.53
+ ],
+ "note": "same settings as rtmpose_m_a3_parity.json, for the int8 file",
+ "simcc_split_ratio": 2.0,
+ "source_images": [
+  "srisuban_001.jpg",
+  "srisuban_006.jpg",
+  "srisuban_009.jpg",
+  "srisuban_015.jpg",
+  "srisuban_023.jpg",
+  "manual_m20_A_Wt.jpg"
+ ],
+ "std": [
+  58.395,
+  57.12,
+  57.375
+ ]
+}

@@ -1,0 +1,95 @@
+{
+ "farms": {
+  "m_val": {
+   "at_pooled_best_epoch": 0.02877404549293948,
+   "last": 0.02984600928020657,
+   "mean_last_n": 0.030511329537226302,
+   "min": 0.028042519564298637,
+   "n": 2,
+   "sd_last_n": 0.0006711315724646498
+  },
+  "srisuban": {
+   "at_pooled_best_epoch": 0.028177992776286555,
+   "last": 0.02872750840003559,
+   "mean_last_n": 0.028823954813474224,
+   "min": 0.028114883779007328,
+   "n": 10,
+   "sd_last_n": 0.0004090901643109763
+  }
+ },
+ "images": {
+  "manual_m20_A_Wt.jpg": {
+   "farm": "m_val",
+   "last": 0.03268742040396137,
+   "mean_last_n": 0.0330279199707383
+  },
+  "manual_m22_A_Wt.jpg": {
+   "farm": "m_val",
+   "last": 0.027004598156451766,
+   "mean_last_n": 0.027994739103714306
+  },
+  "srisuban_001.jpg": {
+   "farm": "srisuban",
+   "last": 0.0238224861046524,
+   "mean_last_n": 0.02463844044374664
+  },
+  "srisuban_002.jpg": {
+   "farm": "srisuban",
+   "last": 0.023855754579292825,
+   "mean_last_n": 0.022606145372794168
+  },
+  "srisuban_006.jpg": {
+   "farm": "srisuban",
+   "last": 0.04892959143141935,
+   "mean_last_n": 0.0482396411268873
+  },
+  "srisuban_007.jpg": {
+   "farm": "srisuban",
+   "last": 0.01978960590848517,
+   "mean_last_n": 0.020194076844948415
+  },
+  "srisuban_009.jpg": {
+   "farm": "srisuban",
+   "last": 0.021397070388071027,
+   "mean_last_n": 0.02203749785798769
+  },
+  "srisuban_014.jpg": {
+   "farm": "srisuban",
+   "last": 0.018859232387272214,
+   "mean_last_n": 0.019042750663206015
+  },
+  "srisuban_015.jpg": {
+   "farm": "srisuban",
+   "last": 0.054910614227101154,
+   "mean_last_n": 0.052674138800778106
+  },
+  "srisuban_020.jpg": {
+   "farm": "srisuban",
+   "last": 0.02249350626610761,
+   "mean_last_n": 0.023352179780468336
+  },
+  "srisuban_023.jpg": {
+   "farm": "srisuban",
+   "last": 0.022798615016911526,
+   "mean_last_n": 0.02439949917962203
+  },
+  "srisuban_027.jpg": {
+   "farm": "srisuban",
+   "last": 0.03041860769104259,
+   "mean_last_n": 0.031055178064303534
+  }
+ },
+ "last_epoch": 300,
+ "last_n_requested": 20,
+ "last_n_used": 20,
+ "n_validations": 300,
+ "pooled": {
+  "best": 0.02827733489572871,
+  "best_epoch": 292,
+  "best_minus_last": -0.0006365903176687102,
+  "last": 0.02891392521339742,
+  "mean_last_n": 0.029105183934099572,
+  "sd_last_n": 0.00042254224119005256
+ },
+ "tail_first_epoch": 281
+}

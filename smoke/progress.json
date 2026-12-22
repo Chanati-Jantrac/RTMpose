@@ -1,0 +1,23 @@
+{
+ "best_metric": 0.6389370090195359,
+ "checkpoint": {
+  "bytes": 41006578,
+  "epoch": 2,
+  "path": "/content/kit_run/work/epoch_2.pth",
+  "sha256": "ebd276ca68202ea671be7179fd2726efff78ada47473d5b38719092b49d6d3dd"
+ },
+ "elapsed_seconds": 9.222584009170532,
+ "epoch": 2,
+ "epoch_seconds": 1.9745910167694092,
+ "loss": 0.8648966811597347,
+ "metric": 0.8565761947334263,
+ "metric_epoch": 2,
+ "metric_name": "shrimp/NME",
+ "resumed_from_epoch": null,
+ "size": "t",
+ "state": "exporting",
+ "tag": "smoke",
+ "total_epochs": 2,
+ "updated_unix": 1797890934.7540092,
+ "updated_utc": "2026-12-21T22:08:54Z"
+}

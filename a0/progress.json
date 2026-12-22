@@ -1,0 +1,33 @@
+{
+ "best_metric": 0.03519958810597433,
+ "checkpoint": {
+  "bytes": 220153527,
+  "epoch": 300,
+  "path": "/content/kit_run/work/epoch_300.pth",
+  "sha256": "4e33e012373eb787dc0d225dc0ed304e7cf06a2e9568e5873cbdaa4ebc901d1d"
+ },
+ "elapsed_seconds": 1590.8750660419464,
+ "epoch": 300,
+ "epoch_seconds": 2.8314597606658936,
+ "loss": 0.04129830887541175,
+ "metric": 0.03756924580803834,
+ "metric_by_farm": {
+  "m_val": {
+   "n": 2,
+   "nme": 0.05034697441760476
+  },
+  "srisuban": {
+   "n": 10,
+   "nme": 0.03501370008612506
+  }
+ },
+ "metric_epoch": 300,
+ "metric_name": "shrimp/NME",
+ "resumed_from_epoch": null,
+ "size": "m",
+ "state": "exporting",
+ "tag": "a0",
+ "total_epochs": 300,
+ "updated_unix": 1797901598.2559078,
+ "updated_utc": "2026-12-22T01:06:38Z"
+}

@@ -1,0 +1,299 @@
+{
+ "config": {
+  "args": {
+   "ann": null,
+   "batch": 16,
+   "bench_keypoints": 20,
+   "bench_sizes": "t,s,m",
+   "benchmark_only": false,
+   "bundle": "/content/kit_data/data.zip",
+   "ckpt_dir": "/content/rtm",
+   "data_dir": null,
+   "dry_run": false,
+   "ema": "auto",
+   "epochs": 2,
+   "export_from": "last",
+   "export_only": false,
+   "fetch_best": false,
+   "fetch_out": "/content/kit_fetch",
+   "fetch_weights": false,
+   "flip_pairs": "project",
+   "img_dir": null,
+   "init_weights": null,
+   "keep_ckpts": 3,
+   "log_interval": 20,
+   "lr": 0.0005,
+   "mmpose_dir": "/content/mmpose",
+   "no_flip": false,
+   "no_fp32_pth": false,
+   "num_keypoints": 20,
+   "num_workers": 2,
+   "out_dir": "/content/kit_out",
+   "parity_n": 3,
+   "pretrained": "zoo",
+   "resume": true,
+   "resume_from": null,
+   "rotate": 180.0,
+   "scale": [
+    0.5,
+    1.5
+   ],
+   "schema": "dv",
+   "seed": null,
+   "size": "t",
+   "skip_int8": false,
+   "tag": "smoke",
+   "use_orig_labels": false,
+   "val_ann": null,
+   "val_every": 1,
+   "val_farm": "srivichai",
+   "val_img_dir": null,
+   "work_dir": "/content/kit_run/work"
+  },
+  "config_file": "rtmpose-t_8xb256-420e_coco-256x192.py"
+ },
+ "created_utc": "2026-12-21T22:08:57Z",
+ "files": [
+  {
+   "bytes": 13599352,
+   "path": "rtmpose_t_smoke.onnx",
+   "role": "onnx_fp32",
+   "sha256": "6b0210a14dfdb097776a273378de72489421b1e8e5e46adb7907318a0a5e715d"
+  },
+  {
+   "bytes": 436643,
+   "path": "rtmpose_t_smoke_parity.npz",
+   "role": "parity_npz",
+   "sha256": "01f6e89cb2791918a0e00a1cf07e50b244bcc94de889a9ef8093b4aa08938dcc"
+  },
+  {
+   "bytes": 3539551,
+   "path": "rtmpose_t_smoke_int8.onnx",
+   "role": "onnx_int8",
+   "sha256": "04a958d3d14c4ca27c3bf9c5057b8c4cfdcd65b4081be4ea7f26dc0d8d3c4521"
+  },
+  {
+   "bytes": 867,
+   "path": "rtmpose_t_smoke_int8_parity.json",
+   "role": "parity_json_int8",
+   "sha256": "7cd618e369ad59ff83a3f3213edfaf711dba35d9a787e8476d743b134a557f36"
+  },
+  {
+   "bytes": 6872196,
+   "path": "rtmpose_t_smoke_fp16.pth",
+   "role": "pth_fp16",
+   "sha256": "83dfc92e53083b8347ba3e70e450c038b006737b232c5f8dcf976029ee974afa"
+  },
+  {
+   "bytes": 13674606,
+   "path": "rtmpose_t_smoke.pth",
+   "role": "pth_fp32",
+   "sha256": "70a1b293679457017c953a480a1b3fca5e843f77228e499b474ca1d613acd9a0"
+  },
+  {
+   "bytes": 3119,
+   "path": "rtmpose_t_smoke_parity.json",
+   "role": "parity_json",
+   "sha256": "f45ee719dbba4d5a2b78e56c55c39b63c0e64397e3359d395e59edfc9922a0a1"
+  },
+  {
+   "bytes": 600,
+   "path": "progress.json",
+   "role": "progress",
+   "sha256": "213a5230ccba72fab248c27046c3de62ab5d2ae96037774e9a391301bb2f501c"
+  },
+  {
+   "bytes": 144,
+   "path": "status.log",
+   "role": "status_log",
+   "sha256": "562cfcfc2aa1258dc4d0cb6c99e45dedfcdae48d3481d8774ec465eaf40bdb01"
+  },
+  {
+   "bytes": 10408,
+   "path": "resolved_overrides.json",
+   "role": "config",
+   "sha256": "1d6bc247f2fd1d81cef8bf7c0c4c808f3fc332dcef22b4d31234e7fabb0b687e"
+  }
+ ],
+ "kit_version": "1",
+ "last_progress": {
+  "best_metric": 0.6389370090195359,
+  "checkpoint": {
+   "bytes": 41006578,
+   "epoch": 2,
+   "path": "/content/kit_run/work/epoch_2.pth",
+   "sha256": "ebd276ca68202ea671be7179fd2726efff78ada47473d5b38719092b49d6d3dd"
+  },
+  "elapsed_seconds": 9.222584009170532,
+  "epoch": 2,
+  "epoch_seconds": 1.9745910167694092,
+  "loss": 0.8648966811597347,
+  "metric": 0.8565761947334263,
+  "metric_epoch": 2,
+  "metric_name": "shrimp/NME",
+  "resumed_from_epoch": null,
+  "size": "t",
+  "state": "exporting",
+  "tag": "smoke",
+  "total_epochs": 2,
+  "updated_unix": 1797890934.7540092,
+  "updated_utc": "2026-12-21T22:08:54Z"
+ },
+ "licence_note": "pretrained=zoo uses AIC+COCO model-zoo weights whose licence is unchecked: research only, not shippable",
+ "mode": "train",
+ "models": [
+  {
+   "checkpoint_load": {
+    "checkpoint": "_slim_for_load.pth",
+    "missing_keys": 0,
+    "unexpected_examples": [],
+    "unexpected_keys": 0
+   },
+   "files": {
+    "onnx_fp32": "rtmpose_t_smoke.onnx",
+    "onnx_int8": "rtmpose_t_smoke_int8.onnx",
+    "parity_json": "rtmpose_t_smoke_parity.json",
+    "parity_json_int8": "rtmpose_t_smoke_int8_parity.json",
+    "parity_npz": "rtmpose_t_smoke_parity.npz",
+    "pth_fp16": "rtmpose_t_smoke_fp16.pth",
+    "pth_fp32": "rtmpose_t_smoke.pth"
+   },
+   "flip_indices": [
+    0,
+    2,
+    1,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    12,
+    11,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+   ],
+   "flip_test": true,
+   "input_size": [
+    192,
+    256
+   ],
+   "keypoints": [
+    "rostrum",
+    "eye_L",
+    "eye_R",
+    "carapace_end",
+    "a1_end",
+    "a2_end",
+    "a3_end",
+    "a4_end",
+    "a5_end",
+    "a6_end",
+    "telson_end",
+    "uropod_L",
+    "uropod_R",
+    "vent_c_a1",
+    "vent_a1_a2",
+    "vent_a2_a3",
+    "vent_a3_a4",
+    "vent_a4_a5",
+    "vent_a5_a6",
+    "vent_a6_tel"
+   ],
+   "name": "rtmpose_t_smoke",
+   "params": 3393458,
+   "parity": {
+    "onnx_fp32": {
+     "file": "rtmpose_t_smoke.onnx",
+     "max_abs_logit_diff": 5e-06,
+     "max_kp_diff_crop_px": 0.0,
+     "max_kp_diff_input_px": 0.0,
+     "mean_kp_diff_input_px": 0.0,
+     "n_images": 3,
+     "n_points": 60,
+     "nme_vs_labels": {
+      "n_images": 3,
+      "nme_mean": 0.9703069471726953,
+      "pck10_mean": 0.016666666666666666,
+      "per_image_nme": [
+       0.9876529005397877,
+       1.0737669666071523,
+       0.849500974371146
+      ]
+     }
+    },
+    "onnx_int8": {
+     "file": "rtmpose_t_smoke_int8.onnx",
+     "max_abs_logit_diff": 0.154931,
+     "max_kp_diff_crop_px": 213.1941,
+     "max_kp_diff_input_px": 191.5235,
+     "mean_kp_diff_input_px": 72.05155,
+     "n_images": 3,
+     "n_points": 60,
+     "nme_vs_labels": {
+      "n_images": 3,
+      "nme_mean": 0.927442447206988,
+      "pck10_mean": 0.03333333333333333,
+      "per_image_nme": [
+       0.9937611114564024,
+       1.0205558831402413,
+       0.7680103470243205
+      ]
+     },
+     "note": "numbers only; no acceptance claim; dynamic quantisation of a conv net may not be faster on every CPU",
+     "weight_type": "QUInt8"
+    },
+    "pth_fp16": {
+     "file": "rtmpose_t_smoke_fp16.pth",
+     "max_abs_logit_diff": 0.023664,
+     "max_kp_diff_crop_px": 213.1934,
+     "max_kp_diff_input_px": 191.5,
+     "mean_kp_diff_input_px": 8.67618,
+     "n_images": 3,
+     "n_points": 60,
+     "nme_vs_labels": {
+      "n_images": 3,
+      "nme_mean": 0.9718219131751128,
+      "pck10_mean": 0.016666666666666666,
+      "per_image_nme": [
+       1.0035216926426993,
+       1.0738219675940575,
+       0.8381220792885818
+      ]
+     },
+     "note": "fp16-rounded weights run in fp32 on CPU"
+    }
+   },
+   "parity_input_kind": "real crops from the validation set",
+   "simcc_split_ratio": 2.0,
+   "size": "t",
+   "trained_epochs_in_checkpoint": 2,
+   "trained_from_checkpoint": "epoch_2.pth"
+  }
+ ],
+ "n_train": 54,
+ "n_val": 13,
+ "tag": "smoke",
+ "versions": {
+  "cv2": "4.11.0",
+  "mmcv": "2.1.0",
+  "mmengine": "0.10.4",
+  "mmpose": "1.3.2",
+  "numpy": "1.26.4",
+  "onnx": "1.23.2",
+  "onnxruntime": "1.23.2",
+  "python": "3.10.22",
+  "torch": "2.1.2+cu121"
+ },
+ "zoo_checkpoint": {
+  "name": "rtmpose-tiny_simcc-aic-coco_pt-aic-coco_420e-256x192-cfc8f33d_20230126.pth",
+  "sha256": "e84eb5b9ee9432259bdd19d6a01156604ba27139ca6373ddb4ee7aa290d528e9"
+ }
+}

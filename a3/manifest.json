@@ -1,0 +1,528 @@
+{
+ "config": {
+  "args": {
+   "ann": null,
+   "batch": 16,
+   "bench_keypoints": 20,
+   "bench_sizes": "t,s,m",
+   "benchmark_only": false,
+   "bundle": "/content/kit_data/data.zip",
+   "ckpt_dir": "/content/rtm",
+   "data_dir": null,
+   "dry_run": false,
+   "ema": "auto",
+   "epochs": 300,
+   "export_from": "last",
+   "export_only": false,
+   "fetch_best": false,
+   "fetch_out": "/content/kit_fetch",
+   "fetch_weights": false,
+   "flip_pairs": "project",
+   "img_dir": null,
+   "init_weights": null,
+   "input_hw": [
+    192,
+    128
+   ],
+   "input_size": "192x128",
+   "keep_ckpts": 3,
+   "log_interval": 20,
+   "lr": 0.0005,
+   "mmpose_dir": "/content/mmpose",
+   "no_flip": false,
+   "no_fp32_pth": false,
+   "num_keypoints": 20,
+   "num_workers": 2,
+   "out_dir": "/content/kit_out",
+   "parity_n": 6,
+   "pretrained": "zoo",
+   "reinit": [],
+   "reinit_layers": "",
+   "resume": true,
+   "resume_from": null,
+   "rotate": 180.0,
+   "scale": [
+    0.5,
+    1.5
+   ],
+   "schema": "dv",
+   "seed": null,
+   "sigma_xy": [
+    3.267,
+    4.245
+   ],
+   "simcc_sigma": "3.267,4.245",
+   "size": "m",
+   "skip_int8": false,
+   "tag": "a3",
+   "use_orig_labels": false,
+   "val_ann": null,
+   "val_every": 1,
+   "val_farm": "srisuban,m_val",
+   "val_img_dir": null,
+   "work_dir": "/content/kit_run/work"
+  },
+  "config_file": "rtmpose-m_8xb256-420e_coco-256x192.py"
+ },
+ "created_utc": "2026-12-22T05:16:47Z",
+ "files": [
+  {
+   "bytes": 54535437,
+   "path": "rtmpose_m_a3.onnx",
+   "role": "onnx_fp32",
+   "sha256": "835c8c8b347ccb9ce9462de54f06ce9fc36eb58c13e61bba3830f9f3aaa3de09"
+  },
+  {
+   "bytes": 631606,
+   "path": "rtmpose_m_a3_parity.npz",
+   "role": "parity_npz",
+   "sha256": "98f5d4dd0c7b815be42e368db336bcf24097e9552d961de40d08b9044919009d"
+  },
+  {
+   "bytes": 13883155,
+   "path": "rtmpose_m_a3_int8.onnx",
+   "role": "onnx_int8",
+   "sha256": "56a62e22c0c02f0af7e73659a2fc6e084794246f6f674fc7744caddf61d31e90"
+  },
+  {
+   "bytes": 930,
+   "path": "rtmpose_m_a3_int8_parity.json",
+   "role": "parity_json_int8",
+   "sha256": "7aa553eea047bbdbed92d67ade4a8487718795814f9f64fcc32a899a79b85b94"
+  },
+  {
+   "bytes": 27422890,
+   "path": "rtmpose_m_a3_fp16.pth",
+   "role": "pth_fp16",
+   "sha256": "f8e6bce67f0fd1d88e277bfb968f5e09a1493497e59471d5aff032c86aa3a8c8"
+  },
+  {
+   "bytes": 54726468,
+   "path": "rtmpose_m_a3.pth",
+   "role": "pth_fp32",
+   "sha256": "74215a37afb0d6a2e8acca907ba1dd03167d342b218f099ea257bdf348b0933c"
+  },
+  {
+   "bytes": 3515,
+   "path": "rtmpose_m_a3_parity.json",
+   "role": "parity_json",
+   "sha256": "4d02a1e118428c21c8bafbe2545b4581c9d1bbbe14ee374567fa1b3f642e207c"
+  },
+  {
+   "bytes": 758,
+   "path": "progress.json",
+   "role": "progress",
+   "sha256": "fe3944427d41552bcacf7eb14e6f5f95e27d056dd91129ff12e3cfb7444f633b"
+  },
+  {
+   "bytes": 25862,
+   "path": "status.log",
+   "role": "status_log",
+   "sha256": "ea95035c031e9c7ceb90184aeaade743f647e761fd416cd9d4abc6e83eaac086"
+  },
+  {
+   "bytes": 46566,
+   "path": "val_history.jsonl",
+   "role": "val_history",
+   "sha256": "43fdda95542680256e61bdb6f7edb18f65890e8aa279f03a6ca7db6fe4eb4d14"
+  },
+  {
+   "bytes": 393125,
+   "path": "val_per_image.jsonl",
+   "role": "val_per_image",
+   "sha256": "2fd1dfe6fa8404bf00aa2f9650497bd9049d2f3ac4daf5b6873627a7074b04bd"
+  },
+  {
+   "bytes": 1069,
+   "path": "zoo_load_report.json",
+   "role": "zoo_load_report",
+   "sha256": "bc14c2f0a56c0b4e439888f2d2b83ee261fd62d377e5c23df963e837128e85b1"
+  },
+  {
+   "bytes": 10705,
+   "path": "resolved_overrides.json",
+   "role": "config",
+   "sha256": "5645703ca86ae2cd06d52625717f4342e9238888dc7efef163b06cc2903ad44d"
+  },
+  {
+   "bytes": 2272,
+   "path": "val_summary.json",
+   "role": "val_summary",
+   "sha256": "545c98a0ec4f0d2701ff81036a8af02d11f3a6d0e73dc6643feb71a34f13b341"
+  }
+ ],
+ "input_size_hw": [
+  192,
+  128
+ ],
+ "kit_version": "4",
+ "last_progress": {
+  "best_metric": 0.026953582185933554,
+  "checkpoint": {
+   "bytes": 219096951,
+   "epoch": 300,
+   "path": "/content/kit_run/work/epoch_300.pth",
+   "sha256": "ed094846e159a09ae05ae9c622faa90b9e5cf314cc99de6aba0ab59d123506ca"
+  },
+  "elapsed_seconds": 1898.167296886444,
+  "epoch": 300,
+  "epoch_seconds": 4.585710048675537,
+  "loss": 0.0760560636408627,
+  "metric": 0.026953582185933554,
+  "metric_by_farm": {
+   "m_val": {
+    "n": 2,
+    "nme": 0.029560321236789186
+   },
+   "srisuban": {
+    "n": 10,
+    "nme": 0.02643223437576242
+   }
+  },
+  "metric_epoch": 300,
+  "metric_name": "shrimp/NME",
+  "resumed_from_epoch": null,
+  "size": "m",
+  "state": "exporting",
+  "tag": "a3",
+  "total_epochs": 300,
+  "updated_unix": 1797916599.5019188,
+  "updated_utc": "2026-12-22T05:16:39Z"
+ },
+ "licence_note": "pretrained=zoo uses AIC+COCO model-zoo weights whose licence is unchecked: research only, not shippable",
+ "mode": "train",
+ "models": [
+  {
+   "checkpoint_load": {
+    "checkpoint": "_slim_for_load.pth",
+    "missing_keys": 0,
+    "unexpected_examples": [],
+    "unexpected_keys": 0
+   },
+   "files": {
+    "onnx_fp32": "rtmpose_m_a3.onnx",
+    "onnx_int8": "rtmpose_m_a3_int8.onnx",
+    "parity_json": "rtmpose_m_a3_parity.json",
+    "parity_json_int8": "rtmpose_m_a3_int8_parity.json",
+    "parity_npz": "rtmpose_m_a3_parity.npz",
+    "pth_fp16": "rtmpose_m_a3_fp16.pth",
+    "pth_fp32": "rtmpose_m_a3.pth"
+   },
+   "flip_indices": [
+    0,
+    2,
+    1,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    12,
+    11,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+   ],
+   "flip_test": true,
+   "input_size": [
+    128,
+    192
+   ],
+   "keypoints": [
+    "rostrum",
+    "eye_L",
+    "eye_R",
+    "carapace_end",
+    "a1_end",
+    "a2_end",
+    "a3_end",
+    "a4_end",
+    "a5_end",
+    "a6_end",
+    "telson_end",
+    "uropod_L",
+    "uropod_R",
+    "vent_c_a1",
+    "vent_a1_a2",
+    "vent_a2_a3",
+    "vent_a3_a4",
+    "vent_a4_a5",
+    "vent_a5_a6",
+    "vent_a6_tel"
+   ],
+   "name": "rtmpose_m_a3",
+   "params": 13628830,
+   "parity": {
+    "onnx_fp32": {
+     "file": "rtmpose_m_a3.onnx",
+     "max_abs_logit_diff": 5e-06,
+     "max_kp_diff_crop_px": 0.0,
+     "max_kp_diff_input_px": 0.0,
+     "mean_kp_diff_input_px": 0.0,
+     "n_images": 6,
+     "n_points": 120,
+     "nme_vs_labels": {
+      "n_images": 6,
+      "nme_mean": 0.030704758471633453,
+      "pck10_mean": 0.9750000000000001,
+      "per_image_nme": [
+       0.02185023147121972,
+       0.03514825064048588,
+       0.020529614769000736,
+       0.05935007377788398,
+       0.021966482304985387,
+       0.025383897866225035
+      ]
+     }
+    },
+    "onnx_int8": {
+     "file": "rtmpose_m_a3_int8.onnx",
+     "max_abs_logit_diff": 3.311062,
+     "max_kp_diff_crop_px": 43.0805,
+     "max_kp_diff_input_px": 47.9505,
+     "mean_kp_diff_input_px": 4.6718,
+     "n_images": 6,
+     "n_points": 120,
+     "nme_vs_labels": {
+      "n_images": 6,
+      "nme_mean": 0.05344283429028601,
+      "pck10_mean": 0.9166666666666666,
+      "per_image_nme": [
+       0.027275331978186317,
+       0.046865924669311984,
+       0.02793571703667926,
+       0.12735095985714057,
+       0.04817723758889602,
+       0.043051834611501895
+      ]
+     },
+     "note": "numbers only; no acceptance claim; dynamic quantisation of a conv net may not be faster on every CPU",
+     "weight_type": "QUInt8"
+    },
+    "pth_fp16": {
+     "file": "rtmpose_m_a3_fp16.pth",
+     "max_abs_logit_diff": 0.005462,
+     "max_kp_diff_crop_px": 0.8984,
+     "max_kp_diff_input_px": 1.0,
+     "mean_kp_diff_input_px": 0.00833,
+     "n_images": 6,
+     "n_points": 120,
+     "nme_vs_labels": {
+      "n_images": 6,
+      "nme_mean": 0.03074297589118838,
+      "pck10_mean": 0.9750000000000001,
+      "per_image_nme": [
+       0.02185023147121972,
+       0.03514825064048588,
+       0.020529614769000736,
+       0.05957937829521355,
+       0.021966482304985387,
+       0.025383897866225035
+      ]
+     },
+     "note": "fp16-rounded weights run in fp32 on CPU"
+    }
+   },
+   "parity_input_kind": "real crops from the validation set",
+   "simcc_split_ratio": 2.0,
+   "size": "m",
+   "trained_epochs_in_checkpoint": 300,
+   "trained_from_checkpoint": "epoch_300.pth"
+  }
+ ],
+ "n_train": 81,
+ "n_val": 12,
+ "tag": "a3",
+ "val_summary": {
+  "farms": {
+   "m_val": {
+    "at_pooled_best_epoch": 0.029560321236789186,
+    "last": 0.029560321236789186,
+    "mean_last_n": 0.03019834285768485,
+    "min": 0.02894270622678985,
+    "n": 2,
+    "sd_last_n": 0.0007363808896970166
+   },
+   "srisuban": {
+    "at_pooled_best_epoch": 0.02643223437576242,
+    "last": 0.02643223437576242,
+    "mean_last_n": 0.02726588167696935,
+    "min": 0.02643223437576242,
+    "n": 10,
+    "sd_last_n": 0.00031938655917424256
+   }
+  },
+  "images": {
+   "manual_m20_A_Wt.jpg": {
+    "farm": "m_val",
+    "last": 0.02509780031714658,
+    "mean_last_n": 0.026648247421053838
+   },
+   "manual_m22_A_Wt.jpg": {
+    "farm": "m_val",
+    "last": 0.03402284215643179,
+    "mean_last_n": 0.033748438294315876
+   },
+   "srisuban_001.jpg": {
+    "farm": "srisuban",
+    "last": 0.021290688010300037,
+    "mean_last_n": 0.02224861686182564
+   },
+   "srisuban_002.jpg": {
+    "farm": "srisuban",
+    "last": 0.025765566852490634,
+    "mean_last_n": 0.025000284436617937
+   },
+   "srisuban_006.jpg": {
+    "farm": "srisuban",
+    "last": 0.038960849555589976,
+    "mean_last_n": 0.03972952906140797
+   },
+   "srisuban_007.jpg": {
+    "farm": "srisuban",
+    "last": 0.022921267780942018,
+    "mean_last_n": 0.023795924818320182
+   },
+   "srisuban_009.jpg": {
+    "farm": "srisuban",
+    "last": 0.021333119240729215,
+    "mean_last_n": 0.020843625744766038
+   },
+   "srisuban_014.jpg": {
+    "farm": "srisuban",
+    "last": 0.01717290423069176,
+    "mean_last_n": 0.018089959058900686
+   },
+   "srisuban_015.jpg": {
+    "farm": "srisuban",
+    "last": 0.05669349299749602,
+    "mean_last_n": 0.05868768736322757
+   },
+   "srisuban_020.jpg": {
+    "farm": "srisuban",
+    "last": 0.020004832043259244,
+    "mean_last_n": 0.020630762615982654
+   },
+   "srisuban_023.jpg": {
+    "farm": "srisuban",
+    "last": 0.022792746170499582,
+    "mean_last_n": 0.024282362472128054
+   },
+   "srisuban_027.jpg": {
+    "farm": "srisuban",
+    "last": 0.01738687687562575,
+    "mean_last_n": 0.01935006433651679
+   }
+  },
+  "last_epoch": 300,
+  "last_n_requested": 20,
+  "last_n_used": 20,
+  "n_validations": 300,
+  "pooled": {
+   "best": 0.026953582185933554,
+   "best_epoch": 300,
+   "best_minus_last": 0.0,
+   "last": 0.026953582185933554,
+   "mean_last_n": 0.027754625207088608,
+   "sd_last_n": 0.00031847296066049715
+  },
+  "tail_first_epoch": 281
+ },
+ "versions": {
+  "cv2": "4.11.0",
+  "mmcv": "2.1.0",
+  "mmengine": "0.10.4",
+  "mmpose": "1.3.2",
+  "numpy": "1.26.4",
+  "onnx": "1.23.2",
+  "onnxruntime": "1.23.2",
+  "python": "3.10.22",
+  "torch": "2.1.2+cu121"
+ },
+ "zoo_checkpoint": {
+  "name": "rtmpose-m_simcc-aic-coco_pt-aic-coco_420e-256x192-63eb25f7_20230126.pth",
+  "sha256": "5e55be2a03f6e5dcd14d088afc4ae5afe94a4f9de93c22e5deb725ad0eee899d"
+ },
+ "zoo_load": {
+  "checkpoint": "rtmpose-m_simcc-aic-coco_pt-aic-coco_420e-256x192-63eb25f7_20230126.pth",
+  "input_size_hw": [
+   192,
+   128
+  ],
+  "missing_in_checkpoint": [],
+  "non_head_not_loaded": [],
+  "num_keypoints": 20,
+  "params_in_model": 13652119,
+  "params_not_loaded": 922644,
+  "reinitialised": [
+   {
+    "checkpoint_shape": [
+     384,
+     256
+    ],
+    "model_shape": [
+     256,
+     256
+    ],
+    "name": "head.cls_x.weight"
+   },
+   {
+    "checkpoint_shape": [
+     512,
+     256
+    ],
+    "model_shape": [
+     384,
+     256
+    ],
+    "name": "head.cls_y.weight"
+   },
+   {
+    "checkpoint_shape": [
+     17
+    ],
+    "model_shape": [
+     20
+    ],
+    "name": "head.final_layer.bias"
+   },
+   {
+    "checkpoint_shape": [
+     17,
+     768,
+     7,
+     7
+    ],
+    "model_shape": [
+     20,
+     768,
+     7,
+     7
+    ],
+    "name": "head.final_layer.weight"
+   },
+   {
+    "checkpoint_shape": [
+     256,
+     48
+    ],
+    "model_shape": [
+     256,
+     24
+    ],
+    "name": "head.mlp.1.weight"
+   }
+  ],
+  "requested_reinit": [],
+  "tensors_in_model": 362,
+  "tensors_loaded": 357,
+  "unexpected_in_checkpoint": []
+ }
+}
